@@ -1,0 +1,153 @@
+/*
+    style.css - Styling for Coding Ninja 10x Event Poster
+    Organized for maintainability and clarity. Responsive for mobile and desktop.
+*/
+
+:root {
+    /* Distinctive color scheme */
+    --primary: #1a1a2e;
+    --accent: #e94560;
+    --background: #f5f6fa;
+    --text: #222;
+    --secondary: #0f3460;
+    --button: #0f3460;
+    --button-hover: #e94560;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+.poster-container {
+    max-width: 500px;
+    margin: 2rem auto;
+    background: #fff;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 32px rgba(30,30,60,0.15);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    /* Responsive width */
+}
+
+.club-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+}
+.club-logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(233,69,96,0.15);
+}
+.club-name {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 2px;
+    text-shadow: 0 2px 8px rgba(30,30,60,0.08);
+}
+
+.event-title-section {
+    text-align: center;
+}
+.event-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--accent);
+    margin-bottom: 0.3rem;
+    letter-spacing: 1px;
+}
+.event-tagline {
+    font-size: 1.1rem;
+    color: var(--secondary);
+    font-style: italic;
+    margin-bottom: 0.5rem;
+}
+
+.event-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem 1.2rem;
+    background: var(--background);
+    border-radius: 1rem;
+    padding: 1rem;
+    font-size: 1rem;
+}
+.detail-item {
+    display: flex;
+    flex-direction: column;
+}
+.detail-label {
+    font-weight: 600;
+    color: var(--primary);
+    font-size: 0.95rem;
+}
+.detail-value {
+    color: var(--accent);
+    font-weight: 500;
+    font-size: 1.05rem;
+}
+
+.event-description {
+    font-size: 1.05rem;
+    color: var(--secondary);
+    background: #f8f9fa;
+    border-radius: 0.8rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+.cta-section {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+.cta-button {
+    background: var(--button);
+    color: #fff;
+    padding: 0.9rem 2.2rem;
+    border-radius: 2rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(15,52,96,0.12);
+    transition: background 0.2s, color 0.2s, transform 0.2s;
+    letter-spacing: 1px;
+}
+.cta-button:hover {
+    background: var(--button-hover);
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .poster-container {
+        max-width: 98vw;
+        padding: 1rem;
+    }
+    .club-name {
+        font-size: 1.3rem;
+    }
+    .event-title {
+        font-size: 1.3rem;
+    }
+    .event-details {
+        grid-template-columns: 1fr;
+        font-size: 0.98rem;
+    }
+    .cta-button {
+        font-size: 1rem;
+        padding: 0.7rem 1.2rem;
+    }
+}
+
+/* End of style.css */
